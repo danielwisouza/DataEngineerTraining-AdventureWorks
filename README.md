@@ -1,141 +1,29 @@
-# 🚀 Data Engineer Training - AdventureWorks Project  
-**EN 🇺🇸 | PT 🇧🇷**
+# AdventureWorks on Azure
 
-<div align="center">
-  <img src="img/Projeto AdventureWorks.png" alt="AdventureWorks Project" width="450px"/>
-</div>
+An end-to-end data engineering training project with Microsoft’s AdventureWorks sample data. It demonstrates a path from ingestion to BI using a Bronze, Silver, and Gold architecture.
 
----
+**Project type:** Training project · **Tools:** Azure Data Factory, ADLS Gen2, Azure Databricks, Spark, Delta Lake, Power BI
 
-## 📄 Meeting | Reunião
+![Architecture diagram for the AdventureWorks Azure training project](img/Arquitetura.PNG)
 
-> **EN:** Screenshots from the project presentation meeting  
-> **PT:** Prints da reunião de apresentação do projeto
+## What I worked on
 
-<div align="center">
-  <img src="img/Apresentação1.png"/>
-  <img src="img/Apresentação2.png"/>
-</div>
+- Documented ingestion with Azure Data Factory and the organization of data in Azure Data Lake Storage.
+- Demonstrated transformations in Azure Databricks and the connection between Databricks and the data lake.
+- Documented Azure resource organization and access as part of the training scenario.
 
----
+## What you can see
 
-## 📄 About the Project | Sobre o Projeto
+- [Data Factory pipeline](img/Adf.png) and [source storage](img/adls_origen.png)
+- [Databricks workspace organization](img/DataBricks_organiza%C3%A7%C3%A3o.png) and [ADLS integration](img/DataBricks_Integra%C3%A7%C3%A3o_ADLS.png)
+- [Resource management example](img/gerenciamento_recurso1.png)
 
-> **EN:**  
-This project simulates a complete **data engineering** pipeline in the **Azure** cloud ecosystem, covering data ingestion, transformation, storage, and visualization using the **Bronze, Silver, and Gold** layered architecture.
+This repository is a walkthrough of the training project, not a one-command deployment or a production case study.
 
-> **PT:**  
-Este projeto simula um pipeline completo de **engenharia de dados** no ecossistema de nuvem **Azure**, abrangendo ingestão, transformação, armazenamento e visualização dos dados, utilizando a arquitetura em camadas **Bronze, Silver e Gold**.
+<details>
+<summary>Presentation screenshots</summary>
 
-### 🎯 Goals | Objetivos
-- 🚀 Build a structured Data Lake using Delta format.  
-- 🛠️ Create ingestion, transformation, and analysis pipelines.  
-- 📊 Enable data visualization with Power BI.
+- [Presentation screenshot 1](img/Apresenta%C3%A7%C3%A3o1.png)
+- [Presentation screenshot 2](img/Apresenta%C3%A7%C3%A3o2.png)
 
----
-
-## 🛠️ Technologies Used | Tecnologias Utilizadas
-
-- Azure Blob Storage  
-- Azure Data Lake Storage Gen2 (ADLS)  
-- Azure Data Factory (ADF)  
-- Data Flows  
-- Dedicated SQL Pool  
-- Serverless SQL Pool  
-- Apache Spark Pool  
-- Azure Databricks  
-- Azure Cost Management  
-- Azure Security & Resource Management
-
----
-
-## 🧱 Architecture | Arquitetura
-
-<div align="center">
-  <img src="img/Arquitetura.PNG" alt="Project Architecture" width="750px"/>
-</div>
-
----
-
-## ⚙️ Main Implementations | Principais Implementações
-
-### 📂 Azure Resource Management | Gerenciamento de Recursos Azure
-> **EN:** Organization and permission structure for project resources  
-> **PT:** Organização e estrutura de permissões dos recursos do projeto
-
-<div align="center">
-  <img src="img/gerenciamento_recurso1.png" width="700px"/>
-  <img src="img/gerenciamento_recurso2.png" width="700px"/>
-</div>
-
----
-
-### 🛢️ Data Lake with Delta Format | Data Lake com Formato Delta
-
-<div align="center">
-  <img src="img/ADLS.png" width="700px"/>
-  <img src="img/ADLS_parquet.png" width="700px"/>
-</div>
-
----
-
-### 🔗 Data Ingestion with ADF | Ingestão de Dados com Azure Data Factory
-
-<div align="center">
-  <img src="img/adls_origen.png" width="700px"/>
-  <img src="img/Adf.png" width="700px"/>
-</div>
-
----
-
-### 🔥 Processing with Databricks | Processamento com Databricks
-
-> **EN:** Implementation of **Medallion Architecture** using Spark  
-> **PT:** Implementação da **Arquitetura Medallion** com Spark
-
-<div align="center">
-  <img src="img/DataBricks_organização.png" width="700px"/>
-  <img src="img/DataBricks_Cluster1.png" width="700px"/>
-  <img src="img/DataBricks_Cluster2.png" width="700px"/>
-</div>
-
-#### 🔗 Databricks + ADLS Integration | Integração Databricks + ADLS
-
-<div align="center">
-  <img src="img/DataBricks_Integração_ADLS.png" width="700px"/>
-  <img src="img/DataBricks_Integração_ADLS_2.png" width="700px"/>
-</div>
-
----
-
-### 🏅 Bronze, Silver and Gold Layers | Camadas Bronze, Silver e Gold
-
-<div align="center">
-  <img src="img/DataBricks_Camadas.png" width="700px"/>
-</div>
-
----
-
-### 📈 Power BI Visualization | Visualização com Power BI
-
-<div align="center">
-  <img src="img/PowerBI.png" width="700px"/>
-</div>
-
----
-
-### 💰 Cost Management | Gerenciamento de Custos
-
-<div align="center">
-  <img src="img/Custo1.png" width="700px"/>
-</div>
-
----
-
-## 📬 Contact | Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/danielwisouza/)
-
----
-
-[🔝 Back to top | Voltar ao topo](#)
+</details>
